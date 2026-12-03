@@ -45,3 +45,5 @@ I design, build, and run whole systems.
 ## Request
 
 The full drawing set is at [hyrivera.com](https://hyrivera.com). To start a conversation, use the [contact form](https://hyrivera.com/#contact), [email](mailto:hector@hyrivera.com), or [LinkedIn](https://www.linkedin.com/in/hector-hyrmedia).
+
+[![@hyrmedia-hector's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=hyrmedia-hector&theme=0)](https://git-wrapped.com/2026/hyrmedia-hector)
