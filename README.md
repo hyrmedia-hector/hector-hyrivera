@@ -11,7 +11,7 @@ I design, build, and run whole systems.
 
 | Mark | Dimension | Value |
 | :-: | :-- | --: |
-| A | In service since 2017 | 8+ yr |
+| A | In service since 2017 | 8+ years |
 | B | Services on the platform | 30 |
 | C | Services architected from scratch | 5 |
 | D | Validation gates | 4 |
@@ -23,14 +23,14 @@ I design, build, and run whole systems.
 
 | Detail | Work | Materials |
 | :-: | :-- | :-- |
-| A | **Agent harness** at accesso<br>Deterministic checks tell the model what correct code is. A review job compresses each diff, so the model reads less and still finds the issues. | ArchUnit, SonarLint, PMD, SpotBugs, GitHub Actions |
-| B | **[What's The Hundo?](https://apps.apple.com/us/app/whats-the-hundo/id6788247121)**<br>iOS app, live on the App Store. Hundo catch CP for every raid boss in the current rotation. | Swift, SwiftUI, widgets, Live Activities |
-| C | **IV League**<br>iOS app, in development. A Pokémon GO PvP companion. A Go battle engine runs behind a Cloudflare Worker. | SwiftUI, Go, Cloudflare Workers |
-| D | **[Little Thrills](https://hyrmedia.com)**<br>Mobile app. Rate theme park rides on thrill and kid-friendliness. | |
-| E | **[ARSPoGo.com](https://arspogo.com)**<br>Pokémon GO trainer lookup site, with Discord slash commands for profile search and lucky-friend tracking. | TypeScript, React, Supabase |
-| F | **[Team Tracker](https://battle.hyrivera.com/)**<br>Team manager for Battle Frontier Pokémon GO PvP. Captains set the lineups and score the bouts. | Discord sign-in |
-| G | **Sparky Bot**<br>Discord bot for gaming communities. Custom commands, moderation helpers, and small automation jobs. | JavaScript, Discord.js |
-| H | **[Scrum Poker](https://github.com/hyrmedia-hector/scrum-poker)**<br>Real-time planning poker. Durable Objects hold the room state, and D1 keeps the vote history. | React, Cloudflare Workers, Durable Objects, D1 |
+| A | **Agent harness** at accesso<br>Deterministic checks define correct code for the model. A review job compresses each diff, so the model reads less and still finds the issues. | ArchUnit, SonarLint, PMD, SpotBugs, GitHub Actions |
+| B | **[What's The Hundo?](https://apps.apple.com/us/app/whats-the-hundo/id6788247121)**<br>An iOS app on the App Store. It shows the hundo catch CP for every raid boss in the current rotation. | Swift, SwiftUI, widgets, Live Activities |
+| C | **IV League**<br>A Pokémon GO PvP companion for iOS, in development. Its Go battle engine runs behind a Cloudflare Worker. | SwiftUI, Go, Cloudflare Workers |
+| D | **[Little Thrills](https://hyrmedia.com)**<br>A mobile app to rate theme park rides on thrill and kid-friendliness. | |
+| E | **[ARSPoGo.com](https://arspogo.com)**<br>A Pokémon GO trainer lookup site. Its Discord slash commands search profiles and track lucky friends. | TypeScript, React, Supabase |
+| F | **[Team Tracker](https://battle.hyrivera.com/)**<br>A team manager for Battle Frontier Pokémon GO PvP. Captains set the lineups and score the bouts. | Discord sign-in |
+| G | **Sparky Bot**<br>A Discord bot for gaming communities. It runs custom commands, moderation helpers, and small automation jobs. | JavaScript, Discord.js |
+| H | **[Scrum Poker](https://github.com/hyrmedia-hector/scrum-poker)**<br>A real-time planning poker site. Durable Objects hold the room state, and D1 keeps the vote history. | React, Cloudflare Workers, Durable Objects, D1 |
 
 ## Materials
 
@@ -44,6 +44,6 @@ I design, build, and run whole systems.
 
 ## Request
 
-The full drawing set is at [hyrivera.com](https://hyrivera.com). To start a conversation, use the [contact form](https://hyrivera.com/#contact), [email](mailto:hector@hyrivera.com), or [LinkedIn](https://www.linkedin.com/in/hector-hyrmedia).
+My portfolio is at [hyrivera.com](https://hyrivera.com). To contact me, use the [contact form](https://hyrivera.com/#contact), [email](mailto:hector@hyrivera.com), or [LinkedIn](https://www.linkedin.com/in/hector-hyrmedia).
 
 [![@hyrmedia-hector's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=hyrmedia-hector&theme=0)](https://git-wrapped.com/2026/hyrmedia-hector)
